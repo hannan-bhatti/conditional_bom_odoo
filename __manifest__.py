@@ -16,7 +16,8 @@ fully cover the required quantity, standard Odoo behavior is unchanged and a chi
 Manufacturing Order is created as usual.
     """,
     "category": "Manufacturing",
-    "author": "EBITDA Solutions",
+    "author": "Azentra Consulting",
+    "website": "https://azentraconsulting.vercel.app",
     "depends": ["mrp"],
     "data": [],
     "installable": True,
